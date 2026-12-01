@@ -5,7 +5,7 @@ curve = "easeout"
 
 [animation.windows_in]
 enabled = true
-duration_ms = 150
+duration_ms = 100
 curve = "ease"
 style = "zoom"
 

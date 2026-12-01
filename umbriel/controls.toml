@@ -58,28 +58,6 @@
 [[scratchpad]]
 name = "magic"
 
-[[window_rule]]
-blur = true
-
-[[window_rule]]
-match.app_id = "^hyprland-run$"
-default_floating = true
-default_position = { anchor = "bottom_left", x = 20, y = 0 }
-
-[[window_rule]]
-match.app_id = "^org[.]kde[.]kcalc$"
-default_floating = true
-
-[[window_rule]]
-match.app_id = "^org[.]gnome[.]FileRoller$"
-default_floating = true
-default_floating_size_px = { width = 1000, height = 700 }
-
-[[window_rule]]
-match.app_id = "^vesktop$"
-default_output = "HDMI-A-1"
-default_workspace = "Z"
-
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
 blur = true

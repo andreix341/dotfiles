@@ -1,9 +1,9 @@
 {
   "$schema": "https://opencode.ai/theme.json",
   "defs": {
-    "bg": "#000000",
-    "bgSelect": "#3A2A4D",
-    "bgDim": "#000000",
+    "bg": "transparent",
+    "bgSelect": "#62427A",
+    "bgDim": "transparent",
     "fg": "#EEEEEE",
     "white": "#FFFFFF",
     "purple": "#C9A0DC",

@@ -6,20 +6,22 @@ return {
   event = "VeryLazy",
   config = function()
     require("scrollbar").setup({
-      show = true,
-      show_in_active_only = false,
-      hide_if_all_visible = false, -- hide scrollbar when everything fits on screen
-      handle = {
-        color = "#4f4f4f", -- scrollbar handle color
+      scrollbar = {
+        show = true,
+        visibility = "all",
+        hide_if_all_visible = false, -- hide scrollbar when everything fits on screen
+        thumb = {
+          highlight = "#4f4f4f", -- scrollbar handle color
+        },
       },
       marks = {
-        Search = { color = "#ffcc00" }, -- bright yellow like VS Code
-        Error = { color = "#ff5555" },
-        Warn = { color = "#ffaa00" },
-        Info = { color = "#88ccff" },
-        Hint = { color = "#77dd77" },
+        Search = { highlight = { fg = "#ffcc00" } }, -- bright yellow like VS Code
+        Error = { highlight = { fg = "#ff5555" } },
+        Warn = { highlight = { fg = "#ffaa00" } },
+        Info = { highlight = { fg = "#88ccff" } },
+        Hint = { highlight = { fg = "#77dd77" } },
       },
-      handlers = {
+      providers = {
         search = true, -- ← this is the key for in-file search/occurrences
         diagnostic = true,
         gitsigns = true, -- optional: shows git changes
